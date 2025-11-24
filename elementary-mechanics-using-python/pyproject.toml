@@ -1,0 +1,21 @@
+[project]
+name = "elementary-mechanics-using-python"
+version = "0.1.0"
+description = "Code examples for book \"Elementary Mechanics Using Python\" by \"Anders Malthe-Sørenssen\""
+authors = [
+    {name = "Your Name",email = "you@example.com"}
+]
+
+requires-python = ">=3.13"
+dependencies = [
+    "scipy (>=1.16.3,<2.0.0)",
+    "matplotlib (>=3.10.7,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
